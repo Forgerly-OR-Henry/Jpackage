@@ -1,0 +1,30 @@
+JPackage 1.0.0 for Windows x64
+
+The packaging engine is derived from OpenJDK jdk25u jdk-25.0.2+10.
+Upstream and local build information is in UPSTREAM.md.
+See OpenJDK/LICENSE, OpenJDK/ASSEMBLY_EXCEPTION and
+OpenJDK/ADDITIONAL_LICENSE_INFO for the OpenJDK source terms.
+
+The runtime produced by jlink keeps its own module-specific notices
+under jre/legal, including the runtime vendor's license.
+
+FlatLaf 3.7 (FormDev Software GmbH), Gson 2.13.2 (Google),
+and Error Prone annotations 2.41.0 (Google) use the Apache License 2.0.
+See Apache-2.0.txt.
+https://github.com/JFormDesigner/FlatLaf
+https://github.com/google/gson
+https://github.com/google/error-prone
+
+WiX Toolset 7.0.1 and UI, Util and BootstrapperApplications extensions
+are distributed as official precompiled binaries. See WiX.txt for the
+Microsoft Reciprocal License and OSMFEULA.txt for the binary terms.
+Copyright (c) .NET Foundation and contributors. All rights reserved.
+https://github.com/wixtoolset/wix/tree/v7.0.1
+https://docs.firegiant.com/wix/osmf/
+
+The private .NET runtime and its third-party notices are in
+tools/wix/dotnet/LICENSE.txt and tools/wix/dotnet/ThirdPartyNotices.txt.
+https://github.com/dotnet/runtime
+
+This local build contains no signing certificate. The project has not
+selected a separate public license for its original application code.

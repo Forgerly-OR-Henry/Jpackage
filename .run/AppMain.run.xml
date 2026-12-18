@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration name="AppMain" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="gold.debug.packager.AppMain" />
+    <option name="VM_PARAMETERS" value="--enable-native-access=ALL-UNNAMED" />
+    <module name="Jpackage" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

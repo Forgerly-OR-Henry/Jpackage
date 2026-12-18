@@ -1,0 +1,15 @@
+<component name="ArtifactManager">
+  <artifact name="Jpackage:jar">
+    <output-path>$PROJECT_DIR$/target/jar</output-path>
+    <root id="root">
+      <element id="archive" name="Jpackage.jar">
+        <element id="module-output" name="Jpackage" />
+      </element>
+      <element id="directory" name="lib">
+        <element id="library" level="project" name="Maven: com.formdev:flatlaf:3.7" />
+        <element id="library" level="project" name="Maven: com.google.code.gson:gson:2.13.2" />
+        <element id="library" level="project" name="Maven: com.google.errorprone:error_prone_annotations:2.41.0" />
+      </element>
+    </root>
+  </artifact>
+</component>
