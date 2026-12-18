@@ -27,6 +27,7 @@ WiX 在后台生成安装包。用户无需编写 XML，首版不提供通用 Wi
 Jpackage/
 ├── pom.xml
 ├── README.md
+├── config/                               本地调试配置、方案和布局模板
 ├── docs/
 │   ├── File.md                           第一版设计与发布规范
 │   └── Roadmap.md                        后续功能清单
@@ -85,6 +86,8 @@ Jpackage/
 │   └── JPackage.jar
 └── dist/                                 正式发布目录
 ```
+
+根目录的 `config/` 和 `dist/` 各用一份 `.gitignore` 保留目录结构。Git 默认忽略这两个目录下的其他文件和子目录。发行脚本会单独生成发行包内的默认配置。
 
 GUI 内的 `gold.debug.packager.engine` 包负责调用外部进程。两个引擎分别位于 `src/engine/jpackage/` 和 `src/engine/wix/`，通过命令行参数、标准输出、错误输出和退出码与 GUI 协作。共用的 WiX 调用代码 `Wix.java` 随 GUI 和独立引擎分别编译。
 
