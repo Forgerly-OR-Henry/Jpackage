@@ -1,0 +1,20 @@
+# Distribution
+/dist/*
+!/dist/.gitkeep
+
+# Local configuration
+/config/*
+!/config/.gitkeep
+
+# Maven output, runtime logs and generated tools
+/target/
+/logs/
+/tools/
+
+# Local IntelliJ IDEA settings
+/.idea/shelf/
+/.idea/workspace.xml
+/.idea/queries/
+/.idea/dataSources/
+/.idea/dataSources.local.xml
+/.idea/httpRequests/

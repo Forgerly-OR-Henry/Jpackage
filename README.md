@@ -6,7 +6,7 @@ JPackage 可以把 Java 应用制作成可移动的应用目录、MSI 或 EXE，
 
 解压 `JPackage-1.0.0-Windows-x64.zip` 到有写入权限的目录，双击 `JPackage/JPackage.exe`。请保留整套目录，`tools/jpackage/JPackage.exe` 是内部引擎。
 
-源码仓库根目录的 `dist/` 和 `config/` 各只跟踪一份 `.gitignore`。按默认路径在本地构建发行版后，可直接打开 `dist/JPackage/JPackage.exe`。从源码首次运行时，程序会在根目录的 `config/` 下创建默认配置和方案。
+仓库根目录的 `.gitignore` 统一管理忽略规则。`dist/` 和 `config/` 各只跟踪一个空的 `.gitkeep` 文件。按默认路径在本地构建发行版后，可直接打开 `dist/JPackage/JPackage.exe`。从源码首次运行时，程序会在根目录的 `config/` 下创建默认配置和方案。
 
 启动后直接进入「Java 打包」的「入口与依赖」页。顶栏左侧显示当前方案名称，最右侧可切换「Java 打包」和「文件夹打包」。两种模式在本次运行中各自保留未保存的输入、输出设置、当前页面、布局编辑记录和打包日志。退出时会分别询问是否保存修改。
 
